@@ -1,0 +1,17 @@
+{
+  "name": "extracteur-contacts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Relève emails, téléphones français et numéros SIREN et SIRET dans un texte, clé de contrôle vérifiée.",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@9.15.9"
+}
